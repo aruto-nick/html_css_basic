@@ -1,0 +1,133 @@
+@charset "UTF-8";
+/* reset */
+body, h1, h2, h3, h4, h5, h6, p, address,
+ul, ol, li, dl, dt, dd, img, form, table, tr, th, td {
+  margin: 0;
+  padding: 0;
+  border: none;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 100%;
+  text-align: left;
+  list-style-type: none;
+  border-collapse: collapse;
+}
+
+textarea { font-size: 100%; vertical-align:middle;}
+img { border-style: none; display: block; }
+hr { display: none; }
+em{font-style: normal}
+input{line-height:auto;vertical-align:middle;}
+strong.more{color:#c30}
+a{text-decoration: none;}
+
+html {
+
+}
+
+body {
+  font-family:'ヒラギノ角ゴ Pro W3','Hiragino Kaku Gothic Pro','メイリオ',Meiryo,'ＭＳ Ｐゴシック',sans-serif;
+}
+
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -o-box-sizing: border-box;
+  -ms-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+/* 上の部分は気にせずここから書く */
+
+
+
+
+/* 赤・青・緑を横並び */
+.colors{
+  display: flex;
+}
+
+
+/* 白箱のサイズ・枠色 */
+.box{
+  width: 18%;
+  height: 6%;
+  background-color: white;
+  position: absolute;
+  border: 1px solid black;
+}
+
+/* 赤背景 */
+.red{
+  background-color: red;
+  height: 100vh;
+  width: calc(100%/3);
+  position: relative;
+  display: flex;
+}
+
+/* 赤背景の箱位置 */
+.r1{
+  top: 50%;
+  left: 18%;
+}
+
+.r2{
+  top: 50%;
+  left: 41%;
+}
+
+.r3{
+  top: 50%;
+  left: 64%;
+}
+
+/* 青背景 */
+.blue{
+  background-color: blue;
+  height: 100vh;
+  width: calc(100%/3);
+  position: relative;
+}
+
+/* 青背景の箱位置 */
+.b1{
+  width: 18%;
+  top: 5%;
+  left: 34%;
+}
+
+.b2{
+  top: 5%;
+  left: 57%;
+}
+
+.b3{
+  top: 5%;
+  left: 80%;
+}
+
+
+/* 緑背景 */
+.green{
+  background-color: green;
+  height: 100vh;
+  width: calc(100%/3);
+  position: relative;
+}
+
+/* 緑背景の箱位置 */
+.g1{
+  top: 72%;
+  left: 2%;
+}
+
+.g2{
+  top: 82%;
+  left: 2%;
+}
+
+.g3{
+  top: 92%;
+  left: 2%;
+}
