@@ -50,11 +50,10 @@ body {
 
 /* 白箱のサイズ・枠色 */
 .box{
-  width: 18%;
-  height: 6%;
   background-color: white;
-  position: absolute;
   border: 1px solid black;
+  width: 100px;
+  height: 100px;
 }
 
 /* 赤背景 */
@@ -62,72 +61,34 @@ body {
   background-color: red;
   height: 100vh;
   width: calc(100%/3);
-  position: relative;
   display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
 }
 
-/* 赤背景の箱位置 */
-.r1{
-  top: 50%;
-  left: 18%;
-}
-
-.r2{
-  top: 50%;
-  left: 41%;
-}
-
-.r3{
-  top: 50%;
-  left: 64%;
-}
 
 /* 青背景 */
 .blue{
   background-color: blue;
   height: 100vh;
   width: calc(100%/3);
-  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  gap: 20px;
+  padding-top: 20px;
 }
-
-/* 青背景の箱位置 */
-.b1{
-  width: 18%;
-  top: 5%;
-  left: 34%;
-}
-
-.b2{
-  top: 5%;
-  left: 57%;
-}
-
-.b3{
-  top: 5%;
-  left: 80%;
-}
-
 
 /* 緑背景 */
 .green{
   background-color: green;
   height: 100vh;
   width: calc(100%/3);
-  position: relative;
-}
-
-/* 緑背景の箱位置 */
-.g1{
-  top: 72%;
-  left: 2%;
-}
-
-.g2{
-  top: 82%;
-  left: 2%;
-}
-
-.g3{
-  top: 92%;
-  left: 2%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 20px;
+  padding-left: 20px;
 }
